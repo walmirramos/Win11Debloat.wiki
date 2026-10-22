@@ -31,4 +31,4 @@ Alguns ajustes usam políticas locais do Windows ou do navegador. Essa mensagem,
 Alguns dependem do aplicativo Obter Ajuda. Se ele foi removido, pode ser necessário reinstalá-lo pela Microsoft Store.
 
 ---
-[Projeto no GitHub](https://github.com/walmirramos/Win11Debloat) · Documentação adaptada da [wiki original](https://github.com/Raphire/Win11Debloat/wiki). Créditos e licença original preservados.
+[Projeto no GitHub](https://github.com/walmirramos/Win11Debloat) · Licença MIT.

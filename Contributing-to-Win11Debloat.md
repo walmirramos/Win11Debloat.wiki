@@ -25,4 +25,4 @@ Os catálogos ficam em `Config/Languages/pt-BR`. Preserve as chaves, os parâmet
 
 ## Documentação e licença
 
-Mantenha os links de ajuda atualizados e descreva as limitações de cada recurso. Esta versão deriva de [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat); a licença MIT e os avisos de direitos autorais originais devem acompanhar as cópias e distribuições.
+Mantenha os links de ajuda atualizados e descreva as limitações de cada recurso. A licença MIT e os avisos de direitos autorais do arquivo LICENSE devem acompanhar as cópias e distribuições.
